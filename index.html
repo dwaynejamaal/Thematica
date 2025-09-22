@@ -1,0 +1,58 @@
+<!Doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="flex-container">
+    <img src="assets/images/logo.svg" alt="Thematica logo">
+  </header>
+  <main>
+    <section class="flex-container">
+      <h1>Investment outperformance by design.</h1>
+      <p>Custom thematic portfolios to match your goals.</p>
+    </section>
+
+    <section class="main-container">
+      <!-- Left Column -->
+      <div class="form-container">
+        <!-- Form -->
+        <h2>Create your portfolio</h2>
+        <p>to match your investment goals.</p>
+        <form>
+          <label for="theme">Theme</label>
+          <select id="theme" name="theme" required>
+            <option value="">Choose a portfolio theme</option>
+            <option value="precious-metals">Precious Metals</option>
+            <option value="electric-vehicles">Electric Vehicles</option>
+            <option value="financials">Financials</option>
+          </select>
+          <label for="name">Portfolio Name</label>
+          <input type="text" id="name" name="name" placeholder="Portfolio name">
+          <label for="description">Description</label>
+          <input type="text" id="description" name="description" placeholder="Enter a description for the portfolio">
+          <label for="imgUrl">Cover Image</label>
+          <input type="text" id="imgUrl" name="imgUrl" required placeholder="./assets/images/tech.png" />
+          <div>
+            <button type="reset">Cancel</button>
+            <button type="submit">Create</button>
+          </div>
+        </form>
+      </div>
+      <!-- Gallery (right column) -->
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+  </main>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
