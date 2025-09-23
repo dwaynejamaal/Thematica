@@ -27,7 +27,7 @@
         <!-- Form -->
         <h2>Create your portfolio</h2>
         <p>to match your investment goals.</p>
-        <form>
+        <form id="portfolio-form">
           <label for="theme">Theme</label>
           <select id="theme" name="theme" required>
             <option value="">Choose a portfolio theme</option>
@@ -35,15 +35,19 @@
             <option value="electric-vehicles">Electric Vehicles</option>
             <option value="financials">Financials</option>
           </select>
+          
           <label for="name">Portfolio Name</label>
           <input type="text" id="name" name="name" placeholder="Portfolio name">
+          
           <label for="description">Description</label>
           <input type="text" id="description" name="description" placeholder="Enter a description for the portfolio">
+          
           <label for="imgUrl">Cover Image</label>
-          <input type="text" id="imgUrl" name="imgUrl" required placeholder="./assets/images/tech.png" />
-          <div>
-            <button type="reset">Cancel</button>
-            <button type="submit">Create</button>
+          <input type="url" id="imgUrl" name="imgUrl" required placeholder="Paste link to cover image" />
+          
+          <div class="button-group">
+            <button type="reset" class="button-secondary">Cancel</button>
+            <button type="submit" class="button-primary">Create</button>
           </div>
         </form>
       </div>
